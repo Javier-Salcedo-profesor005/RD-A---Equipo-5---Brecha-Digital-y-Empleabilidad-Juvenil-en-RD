@@ -2,8 +2,6 @@
 
 Este proyecto forma parte de una investigación sobre la oferta académica en TI y la demanda laboral en República Dominicana.
 
-Mi parte consiste en recopilar ofertas de empleo y utilizar Python y Pandas para limpiar los datos, eliminar duplicados y ver cuáles son los puestos y las habilidades más solicitados.
-
 ## Cómo ejecutar el proyecto
 
 ```bash
