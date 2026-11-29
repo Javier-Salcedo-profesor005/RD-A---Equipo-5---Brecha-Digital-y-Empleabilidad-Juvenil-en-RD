@@ -1,0 +1,13 @@
+test_comparacion (test_analisis.Pruebas.test_comparacion) ... ok
+test_deduplicacion_real (test_analisis.Pruebas.test_deduplicacion_real) ... ok
+test_fecha_y_salario (test_analisis.Pruebas.test_fecha_y_salario) ... ok
+test_filtro (test_analisis.Pruebas.test_filtro) ... ok
+test_habilidades (test_analisis.Pruebas.test_habilidades) ... ok
+test_parser_html (test_analisis.Pruebas.test_parser_html) ... ok
+test_ubicaciones_distintas (test_analisis.Pruebas.test_ubicaciones_distintas) ... ok
+test_vacio (test_analisis.Pruebas.test_vacio) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.042s
+
+OK

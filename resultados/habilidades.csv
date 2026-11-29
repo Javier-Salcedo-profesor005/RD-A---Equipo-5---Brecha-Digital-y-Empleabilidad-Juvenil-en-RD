@@ -1,0 +1,56 @@
+﻿habilidad,anuncios,porcentaje
+SQL,7,23.33
+.NET,5,16.67
+Linux,4,13.33
+Soporte técnico,3,10.0
+JavaScript,3,10.0
+C#,3,10.0
+Firewalls,3,10.0
+Cloud,3,10.0
+Inglés,3,10.0
+Java,3,10.0
+Oracle,3,10.0
+Azure,3,10.0
+Redes LAN/WAN,2,6.67
+CSS,2,6.67
+Angular,2,6.67
+HTML,2,6.67
+TCP/IP,2,6.67
+DNS,2,6.67
+DHCP,2,6.67
+Windows Server,2,6.67
+Ciberseguridad,2,6.67
+Gestión de incidentes,2,6.67
+Active Directory,2,6.67
+SQL Server,2,6.67
+Kubernetes,2,6.67
+PowerShell,2,6.67
+QA / pruebas,2,6.67
+ETL,2,6.67
+APIs REST,2,6.67
+Python,2,6.67
+Git,2,6.67
+Node.js,2,6.67
+React,1,3.33
+Security+,1,3.33
+EDR/XDR,1,3.33
+SIEM,1,3.33
+CEH,1,3.33
+Microsoft 365,1,3.33
+Fortinet,1,3.33
+VB.NET,1,3.33
+Bash,1,3.33
+Docker,1,3.33
+CI/CD,1,3.33
+Virtualización,1,3.33
+PostgreSQL,1,3.33
+MySQL,1,3.33
+ISO 27001,1,3.33
+NORTIC,1,3.33
+SAP HANA,1,3.33
+Modelado de datos,1,3.33
+Power BI,1,3.33
+DataStage,1,3.33
+Oracle ODI,1,3.33
+OpenShift,1,3.33
+Quarkus,1,3.33
