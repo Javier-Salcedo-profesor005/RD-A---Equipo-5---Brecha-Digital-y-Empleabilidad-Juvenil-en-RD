@@ -1,0 +1,241 @@
+﻿area_ti,puesto,empresa,fecha,habilidades
+Desarrollo de software,Desarrollador Frontend,Empresa 5,2026-10-04,APIs REST; Python; React
+Soporte y sistemas,Administrador de Sistemas,Empresa 18,2026-11-19,Windows; Atención al cliente; Active Directory
+Soporte y sistemas,Soporte Técnico,Empresa 17,2026-09-07,Active Directory; Office 365; Atención al cliente
+Ciencia de datos e IA,Analista de Datos,Empresa 19,2026-10-28,Machine Learning; SQL; Pandas; Excel; Python
+Soporte y sistemas,Soporte Técnico,Empresa 1,2026-09-03,Atención al cliente; ITIL; Active Directory; Office 365; Linux
+Desarrollo de software,QA Tester,Empresa 7,2026-10-26,APIs REST; Git; SQL; Docker; React
+Redes y ciberseguridad,Administrador de Redes,Empresa 22,2026-09-26,SIEM; Windows Server; Linux; TCP/IP; VPN
+Soporte y sistemas,Soporte Técnico,Empresa 1,2026-09-10,ITIL; Office 365; Linux; Windows; Atención al cliente
+Desarrollo de software,QA Tester,Empresa 33,2026-10-07,SQL; Java; React; Python; APIs REST
+Desarrollo de software,Desarrollador Full Stack,Empresa 29,2026-09-01,Java; React; Git; Docker
+Desarrollo de software,Desarrollador Full Stack,Empresa 14,2026-10-16,Python; React; SQL
+Desarrollo de software,Desarrollador Full Stack,Empresa 33,2026-09-26,Python; APIs REST; React
+Soporte y sistemas,Soporte Técnico,Empresa 26,2026-11-15,Linux; Windows; Office 365
+Desarrollo de software,Desarrollador Frontend,Empresa 6,2026-11-14,React; Java; Docker; Git; SQL
+Soporte y sistemas,Help Desk,Empresa 32,2026-09-20,ITIL; Atención al cliente; Active Directory; Windows
+Soporte y sistemas,Help Desk,Empresa 33,2026-11-20,ITIL; Atención al cliente; Active Directory; Office 365
+Soporte y sistemas,Help Desk,Empresa 2,2026-11-14,ITIL; Active Directory; Windows; Linux; Office 365
+Desarrollo de software,Desarrollador Full Stack,Empresa 7,2026-10-19,Python; Java; APIs REST; Git
+Redes y ciberseguridad,Analista de Seguridad,Empresa 17,2026-09-01,Windows Server; Cisco; VPN; SIEM
+Redes y ciberseguridad,Administrador de Redes,Empresa 31,2026-10-03,Windows Server; Firewalls; Linux
+Soporte y sistemas,Soporte Técnico,Empresa 15,2026-10-29,Linux; Windows; ITIL; Office 365
+Desarrollo de software,Desarrollador Backend,Empresa 40,2026-11-20,SQL; Python; Git; JavaScript; React
+Desarrollo de software,Desarrollador Full Stack,Empresa 40,2026-11-12,Python; SQL; APIs REST
+Ciencia de datos e IA,Ingeniero de Datos,Empresa 7,2026-09-28,Power BI; Pandas; Excel; Machine Learning; SQL
+Ciencia de datos e IA,Analista de Datos,Empresa 36,2026-09-26,Python; Power BI; Estadística; Pandas
+Ciencia de datos e IA,Ingeniero de Datos,Empresa 29,2026-10-05,SQL; Estadística; Python; Excel
+Desarrollo de software,Desarrollador Full Stack,Empresa 24,2026-09-17,Git; Python; Java; React; JavaScript
+Ciencia de datos e IA,Científico de Datos,Empresa 26,2026-09-04,Python; Power BI; Machine Learning
+Ciencia de datos e IA,Ingeniero de Datos,Empresa 10,2026-10-24,Power BI; Pandas; Python; Machine Learning
+Desarrollo de software,Desarrollador Full Stack,Empresa 26,2026-09-16,Python; Java; React
+Desarrollo de software,Desarrollador Backend,Empresa 26,2026-10-20,JavaScript; React; SQL; Docker; Python
+Desarrollo de software,Desarrollador Backend,Empresa 19,2026-09-20,Git; SQL; APIs REST
+Desarrollo de software,Desarrollador Full Stack,Empresa 28,2026-09-04,Docker; Git; APIs REST; JavaScript; Python
+Desarrollo de software,QA Tester,Empresa 29,2026-11-18,Git; SQL; Python
+Soporte y sistemas,Help Desk,Empresa 9,2026-09-22,Linux; Office 365; Atención al cliente; Active Directory
+Desarrollo de software,Desarrollador Full Stack,Empresa 26,2026-10-01,APIs REST; Git; Java; SQL
+Desarrollo de software,Desarrollador Frontend,Empresa 5,2026-09-27,APIs REST; Git; JavaScript; SQL; React
+Soporte y sistemas,Administrador de Sistemas,Empresa 28,2026-09-18,Active Directory; ITIL; Windows; Linux; Atención al cliente
+Redes y ciberseguridad,Analista de Seguridad,Empresa 16,2026-10-18,Windows Server; VPN; Linux; Cisco
+Soporte y sistemas,Administrador de Sistemas,Empresa 25,2026-10-23,Atención al cliente; Active Directory; Linux; ITIL; Office 365
+Soporte y sistemas,Administrador de Sistemas,Empresa 18,2026-11-13,Active Directory; Atención al cliente; ITIL; Windows
+Desarrollo de software,Desarrollador Frontend,Empresa 25,2026-10-22,APIs REST; SQL; React; Python; JavaScript
+Desarrollo de software,QA Tester,Empresa 38,2026-11-02,JavaScript; SQL; Git
+Soporte y sistemas,Administrador de Sistemas,Empresa 16,2026-09-14,Active Directory; ITIL; Windows
+Soporte y sistemas,Help Desk,Empresa 30,2026-09-11,Windows; ITIL; Active Directory; Atención al cliente; Office 365
+Redes y ciberseguridad,Analista de Seguridad,Empresa 9,2026-11-20,VPN; SIEM; TCP/IP; Cisco
+Desarrollo de software,Desarrollador Full Stack,Empresa 34,2026-11-14,Docker; React; JavaScript
+Soporte y sistemas,Soporte Técnico,Empresa 1,2026-11-08,Linux; Office 365; Atención al cliente; ITIL
+Soporte y sistemas,Soporte Técnico,Empresa 31,2026-11-07,Atención al cliente; Active Directory; Windows
+Soporte y sistemas,Help Desk,Empresa 20,2026-09-08,Active Directory; Linux; Atención al cliente
+Desarrollo de software,Desarrollador Frontend,Empresa 28,2026-10-18,APIs REST; Python; Java
+Desarrollo de software,QA Tester,Empresa 24,2026-10-21,Python; Docker; React
+Soporte y sistemas,Help Desk,Empresa 5,2026-09-27,Active Directory; Office 365; ITIL; Windows
+Ciencia de datos e IA,Científico de Datos,Empresa 19,2026-09-14,Power BI; Excel; SQL; Machine Learning; Estadística
+Ciencia de datos e IA,Ingeniero de Datos,Empresa 4,2026-11-16,Power BI; Python; SQL
+Desarrollo de software,Desarrollador Frontend,Empresa 27,2026-09-07,Python; JavaScript; SQL; Java; React
+Soporte y sistemas,Soporte Técnico,Empresa 11,2026-10-13,Active Directory; Atención al cliente; Linux
+Desarrollo de software,QA Tester,Empresa 24,2026-10-13,React; Python; Docker; Java
+Desarrollo de software,Desarrollador Full Stack,Empresa 27,2026-09-16,SQL; APIs REST; React; Java; Docker
+Desarrollo de software,QA Tester,Empresa 13,2026-10-18,APIs REST; JavaScript; React; Java; SQL
+Desarrollo de software,QA Tester,Empresa 16,2026-11-20,Python; SQL; APIs REST; Docker
+Desarrollo de software,Desarrollador Backend,Empresa 17,2026-09-25,JavaScript; Git; React; Java; Docker
+Desarrollo de software,Desarrollador Backend,Empresa 17,2026-10-11,Git; Python; Java; APIs REST
+Soporte y sistemas,Help Desk,Empresa 5,2026-09-04,Windows; Linux; Atención al cliente
+Soporte y sistemas,Administrador de Sistemas,Empresa 17,2026-10-26,Active Directory; Linux; ITIL; Windows
+Soporte y sistemas,Help Desk,Empresa 20,2026-09-20,Active Directory; Office 365; Atención al cliente; ITIL; Linux
+Soporte y sistemas,Help Desk,Empresa 6,2026-11-05,Linux; Active Directory; Atención al cliente
+Ciencia de datos e IA,Ingeniero de Datos,Empresa 3,2026-11-01,Excel; Pandas; SQL; Power BI; Python
+Soporte y sistemas,Administrador de Sistemas,Empresa 40,2026-09-11,Windows; Linux; Atención al cliente
+Soporte y sistemas,Administrador de Sistemas,Empresa 12,2026-09-30,Linux; ITIL; Active Directory
+Soporte y sistemas,Help Desk,Empresa 8,2026-10-08,Office 365; Atención al cliente; ITIL; Active Directory
+Desarrollo de software,Desarrollador Full Stack,Empresa 13,2026-10-27,React; JavaScript; Docker
+Desarrollo de software,Desarrollador Frontend,Empresa 21,2026-09-09,Git; JavaScript; APIs REST; Java
+Desarrollo de software,Desarrollador Backend,Empresa 30,2026-09-05,Python; SQL; JavaScript
+Soporte y sistemas,Administrador de Sistemas,Empresa 3,2026-10-08,Windows; ITIL; Active Directory
+Redes y ciberseguridad,Ingeniero de Redes,Empresa 13,2026-09-10,VPN; Linux; TCP/IP; Firewalls
+Soporte y sistemas,Help Desk,Empresa 1,2026-09-14,Atención al cliente; ITIL; Office 365; Windows; Linux
+Ciencia de datos e IA,Analista de Datos,Empresa 3,2026-09-27,Python; Excel; SQL; Estadística
+Soporte y sistemas,Administrador de Sistemas,Empresa 24,2026-09-24,Office 365; Windows; Active Directory; Atención al cliente; Linux
+Redes y ciberseguridad,Administrador de Redes,Empresa 27,2026-09-13,SIEM; VPN; Linux; Cisco
+Redes y ciberseguridad,Analista de Seguridad,Empresa 18,2026-10-23,SIEM; Firewalls; TCP/IP; Cisco
+Desarrollo de software,Desarrollador Full Stack,Empresa 27,2026-10-24,Java; APIs REST; JavaScript
+Ciencia de datos e IA,Científico de Datos,Empresa 14,2026-09-01,SQL; Power BI; Python; Excel
+Ciencia de datos e IA,Científico de Datos,Empresa 30,2026-09-21,Python; Estadística; Excel
+Desarrollo de software,QA Tester,Empresa 6,2026-11-13,Java; APIs REST; Git; JavaScript; Docker
+Desarrollo de software,Desarrollador Frontend,Empresa 34,2026-09-22,JavaScript; SQL; Docker
+Soporte y sistemas,Soporte Técnico,Empresa 20,2026-09-17,Linux; Office 365; Windows
+Redes y ciberseguridad,Ingeniero de Redes,Empresa 25,2026-09-12,VPN; SIEM; Linux; Windows Server; Firewalls
+Ciencia de datos e IA,Analista de Datos,Empresa 31,2026-09-24,SQL; Python; Power BI; Estadística; Excel
+Desarrollo de software,Desarrollador Frontend,Empresa 16,2026-09-25,Python; Java; React
+Desarrollo de software,QA Tester,Empresa 36,2026-11-20,Docker; React; Git; JavaScript
+Ciencia de datos e IA,Ingeniero de Datos,Empresa 24,2026-10-28,Power BI; SQL; Python; Excel; Pandas
+Soporte y sistemas,Administrador de Sistemas,Empresa 16,2026-10-28,Linux; Active Directory; ITIL; Atención al cliente; Windows
+Desarrollo de software,Desarrollador Full Stack,Empresa 28,2026-10-17,APIs REST; Git; Docker
+Redes y ciberseguridad,Administrador de Redes,Empresa 9,2026-09-11,Firewalls; SIEM; VPN; Cisco; TCP/IP
+Soporte y sistemas,Administrador de Sistemas,Empresa 9,2026-09-04,Atención al cliente; Windows; Active Directory
+Desarrollo de software,QA Tester,Empresa 19,2026-09-22,SQL; Python; React; Git; Java
+Desarrollo de software,Desarrollador Full Stack,Empresa 30,2026-09-19,APIs REST; JavaScript; Git; React
+Redes y ciberseguridad,Administrador de Redes,Empresa 21,2026-10-18,Linux; Windows Server; TCP/IP
+Desarrollo de software,Desarrollador Full Stack,Empresa 21,2026-10-19,Git; Python; APIs REST
+Desarrollo de software,Desarrollador Full Stack,Empresa 29,2026-11-11,JavaScript; React; Git; SQL; Docker
+Desarrollo de software,Desarrollador Full Stack,Empresa 37,2026-09-19,Java; Docker; Python; SQL
+Desarrollo de software,Desarrollador Backend,Empresa 19,2026-11-06,Git; Java; APIs REST; React
+Soporte y sistemas,Help Desk,Empresa 3,2026-09-29,Office 365; Atención al cliente; Linux
+Ciencia de datos e IA,Científico de Datos,Empresa 4,2026-09-17,SQL; Excel; Python; Machine Learning
+Desarrollo de software,Desarrollador Full Stack,Empresa 20,2026-09-14,Java; Git; JavaScript; SQL; React
+Redes y ciberseguridad,Administrador de Redes,Empresa 24,2026-11-19,Linux; Windows Server; Cisco; SIEM
+Redes y ciberseguridad,Analista de Seguridad,Empresa 7,2026-09-09,Linux; SIEM; Firewalls; TCP/IP; Windows Server
+Soporte y sistemas,Soporte Técnico,Empresa 36,2026-10-15,ITIL; Atención al cliente; Linux; Office 365; Active Directory
+Desarrollo de software,Desarrollador Backend,Empresa 3,2026-09-08,Python; SQL; JavaScript; Java; Git
+Desarrollo de software,Desarrollador Backend,Empresa 1,2026-11-18,SQL; JavaScript; APIs REST; Docker; Java
+Soporte y sistemas,Soporte Técnico,Empresa 33,2026-10-10,Office 365; Windows; Linux
+Redes y ciberseguridad,Administrador de Redes,Empresa 25,2026-10-26,TCP/IP; Cisco; Windows Server; Linux; SIEM
+Soporte y sistemas,Administrador de Sistemas,Empresa 15,2026-09-05,Office 365; ITIL; Windows
+Desarrollo de software,QA Tester,Empresa 34,2026-10-04,SQL; Python; Git; Docker
+Desarrollo de software,Desarrollador Frontend,Empresa 13,2026-09-21,Java; JavaScript; SQL; React; Docker
+Ciencia de datos e IA,Ingeniero de Datos,Empresa 35,2026-10-31,Estadística; Excel; Python; Machine Learning
+Ciencia de datos e IA,Ingeniero de Datos,Empresa 15,2026-11-13,Estadística; SQL; Power BI; Python
+Redes y ciberseguridad,Administrador de Redes,Empresa 10,2026-09-05,Cisco; Windows Server; VPN
+Soporte y sistemas,Administrador de Sistemas,Empresa 10,2026-09-04,Windows; Active Directory; ITIL
+Redes y ciberseguridad,Ingeniero de Redes,Empresa 3,2026-09-09,Windows Server; Firewalls; Linux; Cisco; SIEM
+Soporte y sistemas,Soporte Técnico,Empresa 16,2026-09-27,Windows; ITIL; Atención al cliente
+Soporte y sistemas,Help Desk,Empresa 6,2026-11-20,Office 365; Linux; Windows; Atención al cliente; ITIL
+Soporte y sistemas,Help Desk,Empresa 14,2026-10-08,Office 365; Linux; ITIL; Windows
+Desarrollo de software,Desarrollador Full Stack,Empresa 4,2026-10-18,APIs REST; Docker; React; Git
+Soporte y sistemas,Administrador de Sistemas,Empresa 2,2026-10-26,Windows; Office 365; Linux; Atención al cliente; ITIL
+Ciencia de datos e IA,Analista de Datos,Empresa 6,2026-11-13,SQL; Power BI; Python; Estadística
+Desarrollo de software,Desarrollador Backend,Empresa 1,2026-10-15,JavaScript; SQL; Java; APIs REST
+Soporte y sistemas,Help Desk,Empresa 23,2026-11-05,Atención al cliente; Active Directory; Office 365; Windows
+Soporte y sistemas,Soporte Técnico,Empresa 32,2026-09-22,ITIL; Windows; Linux
+Soporte y sistemas,Help Desk,Empresa 36,2026-09-14,Office 365; ITIL; Windows; Active Directory; Atención al cliente
+Soporte y sistemas,Help Desk,Empresa 6,2026-10-25,Windows; Office 365; Active Directory; Linux; Atención al cliente
+Ciencia de datos e IA,Ingeniero de Datos,Empresa 33,2026-09-22,Machine Learning; SQL; Power BI; Estadística
+Ciencia de datos e IA,Ingeniero de Datos,Empresa 39,2026-09-05,Excel; Pandas; Estadística; SQL
+Soporte y sistemas,Administrador de Sistemas,Empresa 36,2026-10-12,Linux; ITIL; Office 365
+Redes y ciberseguridad,Administrador de Redes,Empresa 22,2026-10-30,SIEM; Linux; VPN; Windows Server; TCP/IP
+Desarrollo de software,Desarrollador Frontend,Empresa 10,2026-10-02,Java; Git; Docker; React; JavaScript
+Desarrollo de software,Desarrollador Frontend,Empresa 17,2026-09-14,JavaScript; APIs REST; SQL
+Desarrollo de software,Desarrollador Frontend,Empresa 20,2026-10-09,Git; JavaScript; Python; Java
+Desarrollo de software,QA Tester,Empresa 30,2026-09-05,Docker; APIs REST; SQL
+Redes y ciberseguridad,Ingeniero de Redes,Empresa 19,2026-10-30,Linux; Firewalls; VPN
+Soporte y sistemas,Soporte Técnico,Empresa 16,2026-10-26,Atención al cliente; ITIL; Linux; Windows; Office 365
+Redes y ciberseguridad,Ingeniero de Redes,Empresa 8,2026-10-29,Firewalls; Windows Server; Cisco; TCP/IP
+Desarrollo de software,QA Tester,Empresa 11,2026-10-03,APIs REST; SQL; Python; Git
+Soporte y sistemas,Help Desk,Empresa 12,2026-10-12,Linux; ITIL; Windows
+Desarrollo de software,Desarrollador Frontend,Empresa 11,2026-09-26,Java; Python; Git; SQL; JavaScript
+Redes y ciberseguridad,Ingeniero de Redes,Empresa 2,2026-10-18,Firewalls; TCP/IP; SIEM; Linux; Windows Server
+Desarrollo de software,Desarrollador Backend,Empresa 40,2026-10-16,Python; React; Docker; SQL; Git
+Desarrollo de software,Desarrollador Backend,Empresa 27,2026-10-24,Java; Git; React; Python; JavaScript
+Desarrollo de software,QA Tester,Empresa 34,2026-09-29,APIs REST; JavaScript; Docker; Java
+Soporte y sistemas,Soporte Técnico,Empresa 13,2026-10-31,Atención al cliente; Active Directory; ITIL; Linux; Office 365
+Ciencia de datos e IA,Científico de Datos,Empresa 36,2026-09-17,Pandas; SQL; Estadística; Power BI
+Redes y ciberseguridad,Analista de Seguridad,Empresa 12,2026-11-01,Windows Server; SIEM; Firewalls
+Desarrollo de software,Desarrollador Full Stack,Empresa 21,2026-11-01,Docker; Git; Java; Python
+Redes y ciberseguridad,Analista de Seguridad,Empresa 10,2026-10-09,Cisco; Windows Server; VPN; Firewalls
+Soporte y sistemas,Soporte Técnico,Empresa 34,2026-10-15,Atención al cliente; Windows; ITIL; Linux; Office 365
+Redes y ciberseguridad,Analista de Seguridad,Empresa 39,2026-09-13,Linux; Windows Server; SIEM; TCP/IP; VPN
+Soporte y sistemas,Soporte Técnico,Empresa 26,2026-11-08,Atención al cliente; ITIL; Windows
+Redes y ciberseguridad,Ingeniero de Redes,Empresa 20,2026-09-26,SIEM; Linux; VPN; Cisco
+Soporte y sistemas,Administrador de Sistemas,Empresa 8,2026-11-11,Office 365; Linux; Active Directory
+Soporte y sistemas,Administrador de Sistemas,Empresa 32,2026-11-11,Linux; ITIL; Active Directory
+Redes y ciberseguridad,Administrador de Redes,Empresa 32,2026-09-22,VPN; SIEM; Cisco; Linux; TCP/IP
+Ciencia de datos e IA,Ingeniero de Datos,Empresa 32,2026-10-08,Pandas; Power BI; Machine Learning; Python
+Desarrollo de software,Desarrollador Full Stack,Empresa 2,2026-09-03,Python; Java; Docker; React; APIs REST
+Ciencia de datos e IA,Científico de Datos,Empresa 10,2026-09-05,Machine Learning; Power BI; SQL
+Desarrollo de software,Desarrollador Full Stack,Empresa 22,2026-10-31,SQL; React; APIs REST; Docker; Java
+Desarrollo de software,Desarrollador Backend,Empresa 19,2026-10-08,APIs REST; SQL; React; Git
+Soporte y sistemas,Help Desk,Empresa 23,2026-09-27,Linux; Windows; Office 365; Atención al cliente; Active Directory
+Redes y ciberseguridad,Administrador de Redes,Empresa 38,2026-09-12,TCP/IP; SIEM; VPN
+Soporte y sistemas,Help Desk,Empresa 37,2026-09-07,Office 365; Windows; Atención al cliente; Linux
+Desarrollo de software,QA Tester,Empresa 39,2026-09-08,Docker; Git; JavaScript; APIs REST; Python
+Desarrollo de software,QA Tester,Empresa 12,2026-09-13,React; Docker; Python; SQL; Java
+Soporte y sistemas,Help Desk,Empresa 1,2026-10-18,Office 365; Atención al cliente; ITIL
+Soporte y sistemas,Soporte Técnico,Empresa 27,2026-09-05,Windows; Linux; ITIL; Active Directory
+Redes y ciberseguridad,Administrador de Redes,Empresa 8,2026-10-24,SIEM; TCP/IP; Windows Server; Cisco; VPN
+Redes y ciberseguridad,Ingeniero de Redes,Empresa 38,2026-09-20,Windows Server; TCP/IP; VPN; Cisco
+Desarrollo de software,QA Tester,Empresa 14,2026-09-20,Python; SQL; APIs REST; Java; Git
+Soporte y sistemas,Soporte Técnico,Empresa 14,2026-09-16,Linux; Windows; Office 365
+Redes y ciberseguridad,Administrador de Redes,Empresa 29,2026-09-24,Firewalls; SIEM; Linux
+Soporte y sistemas,Soporte Técnico,Empresa 19,2026-11-20,ITIL; Linux; Atención al cliente; Office 365; Active Directory
+Soporte y sistemas,Soporte Técnico,Empresa 3,2026-09-02,Windows; Atención al cliente; ITIL
+Ciencia de datos e IA,Científico de Datos,Empresa 39,2026-09-22,Excel; Python; Pandas; Estadística
+Soporte y sistemas,Help Desk,Empresa 29,2026-10-31,Active Directory; ITIL; Windows; Atención al cliente; Linux
+Redes y ciberseguridad,Analista de Seguridad,Empresa 31,2026-10-20,Firewalls; VPN; Windows Server; SIEM
+Desarrollo de software,Desarrollador Full Stack,Empresa 39,2026-09-02,Git; APIs REST; SQL
+Soporte y sistemas,Soporte Técnico,Empresa 25,2026-10-20,Linux; Atención al cliente; Active Directory; ITIL; Office 365
+Redes y ciberseguridad,Analista de Seguridad,Empresa 17,2026-10-05,Linux; VPN; Cisco; Firewalls
+Soporte y sistemas,Help Desk,Empresa 10,2026-10-06,ITIL; Linux; Office 365; Atención al cliente; Windows
+Ciencia de datos e IA,Científico de Datos,Empresa 25,2026-09-26,SQL; Pandas; Excel; Python; Machine Learning
+Ciencia de datos e IA,Ingeniero de Datos,Empresa 14,2026-10-03,Estadística; Python; Power BI; Excel; Pandas
+Desarrollo de software,Desarrollador Full Stack,Empresa 5,2026-09-30,Git; Docker; APIs REST; React
+Ciencia de datos e IA,Ingeniero de Datos,Empresa 13,2026-09-25,SQL; Python; Estadística
+Soporte y sistemas,Administrador de Sistemas,Empresa 24,2026-11-13,Office 365; Linux; Active Directory; Windows; ITIL
+Soporte y sistemas,Administrador de Sistemas,Empresa 24,2026-09-14,ITIL; Linux; Windows; Atención al cliente
+Desarrollo de software,Desarrollador Backend,Empresa 23,2026-10-06,Python; APIs REST; Docker; JavaScript; SQL
+Redes y ciberseguridad,Administrador de Redes,Empresa 17,2026-10-06,Cisco; TCP/IP; VPN; Linux
+Desarrollo de software,Desarrollador Backend,Empresa 22,2026-09-26,Docker; Python; APIs REST
+Desarrollo de software,Desarrollador Full Stack,Empresa 30,2026-11-02,Docker; Python; Java
+Soporte y sistemas,Administrador de Sistemas,Empresa 21,2026-11-12,ITIL; Windows; Linux
+Desarrollo de software,Desarrollador Frontend,Empresa 24,2026-10-01,SQL; JavaScript; Python; React; Git
+Desarrollo de software,Desarrollador Backend,Empresa 4,2026-10-04,APIs REST; Python; Docker; JavaScript; React
+Soporte y sistemas,Soporte Técnico,Empresa 20,2026-11-15,Linux; Windows; ITIL; Active Directory; Office 365
+Desarrollo de software,Desarrollador Backend,Empresa 24,2026-11-01,React; SQL; JavaScript; Java
+Soporte y sistemas,Soporte Técnico,Empresa 30,2026-09-25,Active Directory; ITIL; Windows
+Soporte y sistemas,Administrador de Sistemas,Empresa 9,2026-10-28,Linux; Windows; Atención al cliente
+Ciencia de datos e IA,Científico de Datos,Empresa 21,2026-09-30,Python; Machine Learning; Pandas; SQL
+Desarrollo de software,Desarrollador Backend,Empresa 12,2026-10-28,React; SQL; JavaScript; APIs REST; Docker
+Ciencia de datos e IA,Analista de Datos,Empresa 2,2026-10-05,Estadística; Pandas; Machine Learning; SQL; Power BI
+Ciencia de datos e IA,Científico de Datos,Empresa 30,2026-11-01,SQL; Excel; Python
+Redes y ciberseguridad,Ingeniero de Redes,Empresa 14,2026-11-11,Windows Server; Firewalls; Cisco; SIEM
+Soporte y sistemas,Administrador de Sistemas,Empresa 28,2026-10-04,Active Directory; Windows; Linux
+Desarrollo de software,Desarrollador Frontend,Empresa 4,2026-10-08,Python; SQL; Git
+Desarrollo de software,Desarrollador Frontend,Empresa 29,2026-09-01,Git; JavaScript; React; SQL; Python
+Soporte y sistemas,Soporte Técnico,Empresa 18,2026-11-13,Active Directory; ITIL; Atención al cliente
+Redes y ciberseguridad,Administrador de Redes,Empresa 39,2026-09-11,VPN; SIEM; TCP/IP
+Soporte y sistemas,Soporte Técnico,Empresa 14,2026-09-18,ITIL; Active Directory; Office 365; Windows; Linux
+Desarrollo de software,QA Tester,Empresa 4,2026-11-06,Java; React; APIs REST; SQL
+Desarrollo de software,QA Tester,Empresa 31,2026-09-18,Git; JavaScript; Docker; APIs REST; React
+Desarrollo de software,Desarrollador Full Stack,Empresa 37,2026-11-16,Java; Git; SQL
+Soporte y sistemas,Soporte Técnico,Empresa 8,2026-10-16,Active Directory; Office 365; Linux; Atención al cliente; Windows
+Desarrollo de software,Desarrollador Backend,Empresa 32,2026-10-28,Python; Git; Docker; JavaScript; APIs REST
+Desarrollo de software,Desarrollador Backend,Empresa 15,2026-11-19,React; Python; APIs REST
+Desarrollo de software,Desarrollador Backend,Empresa 2,2026-09-13,SQL; React; Python; Git; APIs REST
+Ciencia de datos e IA,Ingeniero de Datos,Empresa 29,2026-09-14,Estadística; Python; SQL; Machine Learning
+Desarrollo de software,QA Tester,Empresa 32,2026-11-14,Git; Python; Docker; Java; SQL
+Soporte y sistemas,Help Desk,Empresa 38,2026-09-30,Active Directory; Atención al cliente; Linux
+Soporte y sistemas,Soporte Técnico,Empresa 2,2026-10-20,Linux; Atención al cliente; Windows; Active Directory; ITIL
+Soporte y sistemas,Administrador de Sistemas,Empresa 26,2026-10-01,ITIL; Linux; Office 365; Active Directory
+Soporte y sistemas,Soporte Técnico,Empresa 21,2026-11-06,ITIL; Office 365; Active Directory
+Soporte y sistemas,Help Desk,Empresa 1,2026-10-17,Atención al cliente; Active Directory; Windows
+Desarrollo de software,Desarrollador Frontend,Empresa 33,2026-09-03,React; SQL; Docker
+Soporte y sistemas,Administrador de Sistemas,Empresa 3,2026-09-06,ITIL; Atención al cliente; Office 365
+Soporte y sistemas,Help Desk,Empresa 18,2026-11-20,Windows; Atención al cliente; ITIL; Active Directory; Linux
+Ciencia de datos e IA,Científico de Datos,Empresa 16,2026-09-06,Python; Pandas; Machine Learning; SQL
+Desarrollo de software,Desarrollador Full Stack,Empresa 6,2026-10-30,React; SQL; Python; Git; JavaScript
+Soporte y sistemas,Administrador de Sistemas,Empresa 37,2026-10-07,Active Directory; Windows; Office 365; ITIL
+Redes y ciberseguridad,Ingeniero de Redes,Empresa 15,2026-10-20,VPN; SIEM; Firewalls
+Ciencia de datos e IA,Ingeniero de Datos,Empresa 20,2026-11-18,Power BI; Pandas; Python; SQL
+Desarrollo de software,Desarrollador Frontend,Empresa 33,2026-11-09,Docker; Python; React; JavaScript
+Soporte y sistemas,Soporte Técnico,Empresa 21,2026-11-11,Linux; Office 365; Atención al cliente; Windows

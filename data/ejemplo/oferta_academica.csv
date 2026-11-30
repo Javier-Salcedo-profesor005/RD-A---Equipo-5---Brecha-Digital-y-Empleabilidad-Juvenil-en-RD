@@ -1,0 +1,151 @@
+﻿area_ti,carrera,institucion,anio,matricula,egresados
+Desarrollo de software,Ingeniería de Software,Institución A,2019,153,15
+Desarrollo de software,Ingeniería de Software,Institución A,2020,177,19
+Desarrollo de software,Ingeniería de Software,Institución A,2021,178,30
+Desarrollo de software,Ingeniería de Software,Institución A,2022,174,18
+Desarrollo de software,Ingeniería de Software,Institución A,2023,191,22
+Desarrollo de software,Ingeniería de Software,Institución A,2024,206,21
+Desarrollo de software,Ingeniería de Software,Institución B,2019,199,29
+Desarrollo de software,Ingeniería de Software,Institución B,2020,187,27
+Desarrollo de software,Ingeniería de Software,Institución B,2021,197,23
+Desarrollo de software,Ingeniería de Software,Institución B,2022,231,25
+Desarrollo de software,Ingeniería de Software,Institución B,2023,236,33
+Desarrollo de software,Ingeniería de Software,Institución B,2024,255,36
+Desarrollo de software,Ingeniería de Software,Institución C,2019,134,20
+Desarrollo de software,Ingeniería de Software,Institución C,2020,136,19
+Desarrollo de software,Ingeniería de Software,Institución C,2021,134,14
+Desarrollo de software,Ingeniería de Software,Institución C,2022,146,22
+Desarrollo de software,Ingeniería de Software,Institución C,2023,161,20
+Desarrollo de software,Ingeniería de Software,Institución C,2024,174,23
+Desarrollo de software,Ingeniería de Software,Institución D,2019,178,21
+Desarrollo de software,Ingeniería de Software,Institución D,2020,185,26
+Desarrollo de software,Ingeniería de Software,Institución D,2021,207,32
+Desarrollo de software,Ingeniería de Software,Institución D,2022,194,34
+Desarrollo de software,Ingeniería de Software,Institución D,2023,196,26
+Desarrollo de software,Ingeniería de Software,Institución D,2024,235,26
+Desarrollo de software,Licenciatura en Informática,Institución A,2019,109,11
+Desarrollo de software,Licenciatura en Informática,Institución A,2020,107,17
+Desarrollo de software,Licenciatura en Informática,Institución A,2021,119,15
+Desarrollo de software,Licenciatura en Informática,Institución A,2022,114,15
+Desarrollo de software,Licenciatura en Informática,Institución A,2023,131,13
+Desarrollo de software,Licenciatura en Informática,Institución A,2024,119,14
+Desarrollo de software,Licenciatura en Informática,Institución B,2019,103,16
+Desarrollo de software,Licenciatura en Informática,Institución B,2020,123,22
+Desarrollo de software,Licenciatura en Informática,Institución B,2021,134,16
+Desarrollo de software,Licenciatura en Informática,Institución B,2022,130,19
+Desarrollo de software,Licenciatura en Informática,Institución B,2023,126,17
+Desarrollo de software,Licenciatura en Informática,Institución B,2024,137,14
+Desarrollo de software,Licenciatura en Informática,Institución D,2019,152,20
+Desarrollo de software,Licenciatura en Informática,Institución D,2020,167,23
+Desarrollo de software,Licenciatura en Informática,Institución D,2021,152,20
+Desarrollo de software,Licenciatura en Informática,Institución D,2022,164,18
+Desarrollo de software,Licenciatura en Informática,Institución D,2023,178,25
+Desarrollo de software,Licenciatura en Informática,Institución D,2024,197,35
+Ciencia de datos e IA,Licenciatura en Ciencia de Datos,Institución A,2019,299,33
+Ciencia de datos e IA,Licenciatura en Ciencia de Datos,Institución A,2020,271,32
+Ciencia de datos e IA,Licenciatura en Ciencia de Datos,Institución A,2021,290,40
+Ciencia de datos e IA,Licenciatura en Ciencia de Datos,Institución A,2022,329,39
+Ciencia de datos e IA,Licenciatura en Ciencia de Datos,Institución A,2023,306,40
+Ciencia de datos e IA,Licenciatura en Ciencia de Datos,Institución A,2024,346,50
+Ciencia de datos e IA,Licenciatura en Ciencia de Datos,Institución B,2019,373,56
+Ciencia de datos e IA,Licenciatura en Ciencia de Datos,Institución B,2020,381,52
+Ciencia de datos e IA,Licenciatura en Ciencia de Datos,Institución B,2021,412,72
+Ciencia de datos e IA,Licenciatura en Ciencia de Datos,Institución B,2022,419,60
+Ciencia de datos e IA,Licenciatura en Ciencia de Datos,Institución B,2023,416,54
+Ciencia de datos e IA,Licenciatura en Ciencia de Datos,Institución B,2024,444,58
+Ciencia de datos e IA,Licenciatura en Ciencia de Datos,Institución D,2019,284,36
+Ciencia de datos e IA,Licenciatura en Ciencia de Datos,Institución D,2020,294,29
+Ciencia de datos e IA,Licenciatura en Ciencia de Datos,Institución D,2021,317,34
+Ciencia de datos e IA,Licenciatura en Ciencia de Datos,Institución D,2022,350,35
+Ciencia de datos e IA,Licenciatura en Ciencia de Datos,Institución D,2023,406,60
+Ciencia de datos e IA,Licenciatura en Ciencia de Datos,Institución D,2024,368,44
+Ciencia de datos e IA,Ingeniería en Inteligencia Artificial,Institución A,2019,264,28
+Ciencia de datos e IA,Ingeniería en Inteligencia Artificial,Institución A,2020,281,50
+Ciencia de datos e IA,Ingeniería en Inteligencia Artificial,Institución A,2021,296,36
+Ciencia de datos e IA,Ingeniería en Inteligencia Artificial,Institución A,2022,291,46
+Ciencia de datos e IA,Ingeniería en Inteligencia Artificial,Institución A,2023,345,47
+Ciencia de datos e IA,Ingeniería en Inteligencia Artificial,Institución A,2024,359,50
+Ciencia de datos e IA,Ingeniería en Inteligencia Artificial,Institución C,2019,246,35
+Ciencia de datos e IA,Ingeniería en Inteligencia Artificial,Institución C,2020,254,36
+Ciencia de datos e IA,Ingeniería en Inteligencia Artificial,Institución C,2021,325,54
+Ciencia de datos e IA,Ingeniería en Inteligencia Artificial,Institución C,2022,324,39
+Ciencia de datos e IA,Ingeniería en Inteligencia Artificial,Institución C,2023,319,36
+Ciencia de datos e IA,Ingeniería en Inteligencia Artificial,Institución C,2024,363,51
+Ciencia de datos e IA,Ingeniería en Inteligencia Artificial,Institución D,2019,254,37
+Ciencia de datos e IA,Ingeniería en Inteligencia Artificial,Institución D,2020,278,44
+Ciencia de datos e IA,Ingeniería en Inteligencia Artificial,Institución D,2021,260,30
+Ciencia de datos e IA,Ingeniería en Inteligencia Artificial,Institución D,2022,286,46
+Ciencia de datos e IA,Ingeniería en Inteligencia Artificial,Institución D,2023,289,40
+Ciencia de datos e IA,Ingeniería en Inteligencia Artificial,Institución D,2024,337,60
+Redes y ciberseguridad,Ingeniería en Telemática,Institución A,2019,305,47
+Redes y ciberseguridad,Ingeniería en Telemática,Institución A,2020,371,50
+Redes y ciberseguridad,Ingeniería en Telemática,Institución A,2021,390,69
+Redes y ciberseguridad,Ingeniería en Telemática,Institución A,2022,413,53
+Redes y ciberseguridad,Ingeniería en Telemática,Institución A,2023,375,44
+Redes y ciberseguridad,Ingeniería en Telemática,Institución A,2024,391,45
+Redes y ciberseguridad,Ingeniería en Telemática,Institución B,2019,418,57
+Redes y ciberseguridad,Ingeniería en Telemática,Institución B,2020,428,70
+Redes y ciberseguridad,Ingeniería en Telemática,Institución B,2021,402,61
+Redes y ciberseguridad,Ingeniería en Telemática,Institución B,2022,500,81
+Redes y ciberseguridad,Ingeniería en Telemática,Institución B,2023,510,70
+Redes y ciberseguridad,Ingeniería en Telemática,Institución B,2024,476,77
+Redes y ciberseguridad,Ingeniería en Telemática,Institución C,2019,279,44
+Redes y ciberseguridad,Ingeniería en Telemática,Institución C,2020,274,30
+Redes y ciberseguridad,Ingeniería en Telemática,Institución C,2021,346,35
+Redes y ciberseguridad,Ingeniería en Telemática,Institución C,2022,338,46
+Redes y ciberseguridad,Ingeniería en Telemática,Institución C,2023,360,53
+Redes y ciberseguridad,Ingeniería en Telemática,Institución C,2024,373,51
+Redes y ciberseguridad,Ingeniería en Telemática,Institución D,2019,160,17
+Redes y ciberseguridad,Ingeniería en Telemática,Institución D,2020,152,27
+Redes y ciberseguridad,Ingeniería en Telemática,Institución D,2021,183,26
+Redes y ciberseguridad,Ingeniería en Telemática,Institución D,2022,203,27
+Redes y ciberseguridad,Ingeniería en Telemática,Institución D,2023,211,35
+Redes y ciberseguridad,Ingeniería en Telemática,Institución D,2024,194,23
+Redes y ciberseguridad,Licenciatura en Seguridad Informática,Institución A,2019,213,26
+Redes y ciberseguridad,Licenciatura en Seguridad Informática,Institución A,2020,217,36
+Redes y ciberseguridad,Licenciatura en Seguridad Informática,Institución A,2021,207,32
+Redes y ciberseguridad,Licenciatura en Seguridad Informática,Institución A,2022,258,39
+Redes y ciberseguridad,Licenciatura en Seguridad Informática,Institución A,2023,267,37
+Redes y ciberseguridad,Licenciatura en Seguridad Informática,Institución A,2024,281,47
+Redes y ciberseguridad,Licenciatura en Seguridad Informática,Institución D,2019,321,47
+Redes y ciberseguridad,Licenciatura en Seguridad Informática,Institución D,2020,341,38
+Redes y ciberseguridad,Licenciatura en Seguridad Informática,Institución D,2021,317,47
+Redes y ciberseguridad,Licenciatura en Seguridad Informática,Institución D,2022,332,34
+Redes y ciberseguridad,Licenciatura en Seguridad Informática,Institución D,2023,391,55
+Redes y ciberseguridad,Licenciatura en Seguridad Informática,Institución D,2024,395,64
+Soporte y sistemas,Técnico Superior en Sistemas,Institución A,2019,103,12
+Soporte y sistemas,Técnico Superior en Sistemas,Institución A,2020,121,17
+Soporte y sistemas,Técnico Superior en Sistemas,Institución A,2021,123,19
+Soporte y sistemas,Técnico Superior en Sistemas,Institución A,2022,139,18
+Soporte y sistemas,Técnico Superior en Sistemas,Institución A,2023,138,19
+Soporte y sistemas,Técnico Superior en Sistemas,Institución A,2024,142,22
+Soporte y sistemas,Técnico Superior en Sistemas,Institución B,2019,374,52
+Soporte y sistemas,Técnico Superior en Sistemas,Institución B,2020,355,50
+Soporte y sistemas,Técnico Superior en Sistemas,Institución B,2021,425,74
+Soporte y sistemas,Técnico Superior en Sistemas,Institución B,2022,451,77
+Soporte y sistemas,Técnico Superior en Sistemas,Institución B,2023,411,55
+Soporte y sistemas,Técnico Superior en Sistemas,Institución B,2024,451,59
+Soporte y sistemas,Técnico Superior en Sistemas,Institución C,2019,200,23
+Soporte y sistemas,Técnico Superior en Sistemas,Institución C,2020,206,22
+Soporte y sistemas,Técnico Superior en Sistemas,Institución C,2021,239,41
+Soporte y sistemas,Técnico Superior en Sistemas,Institución C,2022,246,31
+Soporte y sistemas,Técnico Superior en Sistemas,Institución C,2023,239,26
+Soporte y sistemas,Técnico Superior en Sistemas,Institución C,2024,262,41
+Soporte y sistemas,Ingeniería de Sistemas,Institución A,2019,178,29
+Soporte y sistemas,Ingeniería de Sistemas,Institución A,2020,161,21
+Soporte y sistemas,Ingeniería de Sistemas,Institución A,2021,183,23
+Soporte y sistemas,Ingeniería de Sistemas,Institución A,2022,180,22
+Soporte y sistemas,Ingeniería de Sistemas,Institución A,2023,211,21
+Soporte y sistemas,Ingeniería de Sistemas,Institución A,2024,214,28
+Soporte y sistemas,Ingeniería de Sistemas,Institución C,2019,382,67
+Soporte y sistemas,Ingeniería de Sistemas,Institución C,2020,390,67
+Soporte y sistemas,Ingeniería de Sistemas,Institución C,2021,422,71
+Soporte y sistemas,Ingeniería de Sistemas,Institución C,2022,431,52
+Soporte y sistemas,Ingeniería de Sistemas,Institución C,2023,534,61
+Soporte y sistemas,Ingeniería de Sistemas,Institución C,2024,545,90
+Soporte y sistemas,Ingeniería de Sistemas,Institución D,2019,208,29
+Soporte y sistemas,Ingeniería de Sistemas,Institución D,2020,225,31
+Soporte y sistemas,Ingeniería de Sistemas,Institución D,2021,229,28
+Soporte y sistemas,Ingeniería de Sistemas,Institución D,2022,265,30
+Soporte y sistemas,Ingeniería de Sistemas,Institución D,2023,283,34
+Soporte y sistemas,Ingeniería de Sistemas,Institución D,2024,248,26
